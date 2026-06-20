@@ -1,0 +1,43 @@
+# ===========================================
+# RutAI — root .gitignore
+# ===========================================
+
+# --- Secrets / env (NUNCA subir) ---
+.env
+.env.*
+!.env.example
+*.local
+
+# --- Dependencias ---
+node_modules/
+.pnpm-store/
+
+# --- Python (backend) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# --- Builds / output ---
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# --- Uploads (archivos subidos por usuarios) ---
+uploads/
+backend/uploads/
+
+# --- Logs ---
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
